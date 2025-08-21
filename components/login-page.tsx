@@ -15,9 +15,7 @@ interface LoginPageProps {
 
 export function LoginPage({ onLogin }: LoginPageProps) {
   const [formData, setFormData] = useState({
-    name: "",
     email: "",
-    mobile: "",
     password: "",
   })
 
@@ -43,17 +41,6 @@ export function LoginPage({ onLogin }: LoginPageProps) {
         <CardContent>
           <form onSubmit={handleSubmit} className="space-y-4">
             <div className="space-y-2">
-              <Label htmlFor="name">Full Name</Label>
-              <Input
-                id="name"
-                type="text"
-                placeholder="Enter your full name"
-                value={formData.name}
-                onChange={(e) => handleChange("name", e.target.value)}
-                required
-              />
-            </div>
-            <div className="space-y-2">
               <Label htmlFor="email">Email</Label>
               <Input
                 id="email"
@@ -61,17 +48,6 @@ export function LoginPage({ onLogin }: LoginPageProps) {
                 placeholder="Enter your email"
                 value={formData.email}
                 onChange={(e) => handleChange("email", e.target.value)}
-                required
-              />
-            </div>
-            <div className="space-y-2">
-              <Label htmlFor="mobile">Mobile Number</Label>
-              <Input
-                id="mobile"
-                type="tel"
-                placeholder="Enter your mobile number"
-                value={formData.mobile}
-                onChange={(e) => handleChange("mobile", e.target.value)}
                 required
               />
             </div>
